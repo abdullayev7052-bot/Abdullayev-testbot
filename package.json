@@ -10,6 +10,7 @@
   ],
   "scripts": {
     "setup": "npm install && npm run db:generate && npm run db:push && npm run db:seed && npm run build",
+    "postinstall": "prisma generate --schema=backend/prisma/schema.prisma",
     "db:generate": "npm run generate -w backend",
     "db:push": "npm run db:push -w backend",
     "db:seed": "npm run db:seed -w backend",
